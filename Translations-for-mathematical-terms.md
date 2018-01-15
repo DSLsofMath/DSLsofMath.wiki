@@ -1,0 +1,1 @@
+Here we collect translation from English terms to Swedish for DSL-related terminology.
