@@ -1,4 +1,5 @@
 Here we collect translations between English and Swedish for DSL-related terminology.
+Feel free to add new translations.
 
 | English term | Swedish | Comments |
 | -- | -- | -- |
