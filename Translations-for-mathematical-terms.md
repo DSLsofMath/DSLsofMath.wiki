@@ -6,3 +6,5 @@ Here we collect translations between English and Swedish for DSL-related termino
 | scope | räckvidd | Chapter 1 |
 | quantifier | kvantor, [kvantifikator](https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/kvantifikator) | Chapter 2 |
 | universal quantifier | allkvantor | Chapter 2, ∀ x. P(x) |
+| propositional calculus | satslogik | Chapter 2 |
+| first order logic | första ordningens predikatlogik | Chapter 2 |
