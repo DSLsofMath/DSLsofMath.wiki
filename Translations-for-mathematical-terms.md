@@ -6,6 +6,8 @@ Feel free to add new translations.
 | Domain-specific language | Domän-specifikt språk | |
 | scope | räckvidd | Chapter 1 |
 | bound variable | bunden variabel | Chapter 1 |
+| modulus | absolutbelopp | Chapter 1, complex numbers |
+| argument | argument | Chapter 1, complex numbers |
 | quantifier | kvantor, [kvantifikator](https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/kvantifikator) | Chapter 2 |
 | universal quantifier | allkvantor | Chapter 2, ∀ x. P(x) |
 | propositional calculus | satslogik | Chapter 2 |
