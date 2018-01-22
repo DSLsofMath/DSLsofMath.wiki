@@ -12,6 +12,7 @@ Feel free to add new translations.
 | universal quantifier | allkvantor | Chapter 2, ∀ x. P(x) |
 | propositional calculus | satslogik | Chapter 2 |
 | first order logic | första ordningens predikatlogik | Chapter 2 |
+| limit point | hopningspunkt | Chapter 2 |
 | derivative | derivata | Chapter 3 |
 | differentiate = compute a derivative | derivera = beräkna en derivata | Chapter 3|
 
